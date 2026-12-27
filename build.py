@@ -48,4 +48,5 @@ feed = {"v": 1, "updatedAt": up, "drops": raw["meta"]["feed"].get("drops") or ["
 s = json.dumps(feed, ensure_ascii=False, sort_keys=True, indent=0, separators=(",", ":"))
 if len(s) > 1_500_000: die("ไฟล์ใหญ่เกิน")
 tmp = OUT + ".tmp"; open(tmp, "w", encoding="utf-8").write(s); os.replace(tmp, OUT)
+json.dump({"ranAt": time.strftime("%Y-%m-%dT%H:%M", time.gmtime(now + 7 * 3600)), "updatedAt": up}, open(os.path.join(HERE, "status.json"), "w"))
 print(f"เขียน feed.json แล้ว ข้อมูล {up} โค้ด {len(codes)} รอบ {len(events)} สินค้า {len(deals)} ข้าม {skip or 'ไม่มี'} ขนาด {len(s.encode())//1024} KB")
