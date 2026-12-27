@@ -1546,6 +1546,21 @@
 "url":"https://shopee.co.th/product/705062204/22987149199",
 "was":799
 },
+"rk-dough":{
+"cat":"appliance",
+"checked":"2026-12-26",
+"days":6,
+"hi":3090,
+"img":"https://cf.shopee.co.th/file/th-11134207-81ztp-mukauwzn6ha95c",
+"lo":1079,
+"pct":85,
+"price":1079,
+"rating":"4.9",
+"srcName":"1RAKADEE",
+"title":"KENAIYA เครื่องรีดแป้งไฟฟ้า ตัดเส้นได้ (มีหลายรุ่นให้เลือก)",
+"url":"https://shopee.co.th/product/1396544448/57815536468",
+"was":6999
+},
 "rk-glove":{
 "cat":"tools",
 "checked":"2026-12-26",
@@ -1588,6 +1603,21 @@
 "title":"JASON ลูกบอลบริหารมือ สีแดง",
 "url":"https://shopee.co.th/product/57766351/3731720996",
 "was":139
+},
+"rk-jayfai":{
+"cat":"food",
+"checked":"2026-12-26",
+"days":3,
+"hi":474,
+"img":"https://cf.shopee.co.th/file/th-11134207-7rask-ma420sq20ilw25",
+"lo":154,
+"pct":66,
+"price":154,
+"rating":"4.9",
+"srcName":"1RAKADEE",
+"title":"นงชิม x เจ๊ไฝ ชินรามยอน แบบถ้วย ยกถาด 6 ถ้วย",
+"url":"https://shopee.co.th/product/230890773/43951928553",
+"was":450
 },
 "rk-k650":{
 "cat":"gadget",
@@ -1985,6 +2015,6 @@
 "until":"2026-12-31T00:00"
 }
 },
-"updatedAt":"2026-12-27T22:24",
+"updatedAt":"2026-12-27T22:42",
 "v":1
 }
