@@ -1087,6 +1087,38 @@
 "url":"https://shopee.co.th/product/76502199/44719243817",
 "was":3990
 },
+"p-bowcase":{
+"cat":"phoneacc",
+"checked":"2026-12-26",
+"days":7,
+"hi":24,
+"img":"https://cf.shopee.co.th/file/th-11134207-7ra0k-md2phzzkc1nqa2",
+"lo":16,
+"pct":68,
+"price":16,
+"rating":"4.8",
+"shop":"MobiSkin",
+"srcName":"1RAKADEE",
+"title":"เคส iPhone ลายโบว์ชมพู (เลือกรุ่นได้)",
+"url":"https://shopee.co.th/product/1578013652/25846100208",
+"was":50
+},
+"p-cardcase":{
+"cat":"phoneacc",
+"checked":"2026-12-26",
+"days":8,
+"hi":14,
+"img":"https://cf.shopee.co.th/file/th-11134207-7r98p-luji8owqj68l7b",
+"lo":12,
+"pct":76,
+"price":12,
+"rating":"4.9",
+"shop":"cx shop",
+"srcName":"1RAKADEE",
+"title":"เคสใส TPU มีช่องใส่บัตร สำหรับ iPhone 11-15",
+"url":"https://shopee.co.th/product/1063035025/24276670619",
+"was":50
+},
 "p-dissing":{
 "cat":"phoneacc",
 "checked":"2026-12-26",
@@ -1528,6 +1560,21 @@
 "url":"https://shopee.co.th/product/1915738756/43734140113",
 "was":200
 },
+"rk-haiermite":{
+"cat":"appliance",
+"checked":"2026-12-26",
+"days":7,
+"hi":1990,
+"img":"https://cf.shopee.co.th/file/th-11134207-81ztn-mpdbl2pftse91e",
+"lo":1682,
+"pct":72,
+"price":1682,
+"rating":"5.0",
+"srcName":"1RAKADEE",
+"title":"Haier เครื่องดูดไรฝุ่น HSM-Y201 14kPa",
+"url":"https://shopee.co.th/product/1224076627/43403700745",
+"was":5999
+},
 "rk-handball":{
 "cat":"health",
 "checked":"2026-12-26",
@@ -1938,6 +1985,6 @@
 "until":"2026-12-31T00:00"
 }
 },
-"updatedAt":"2026-12-27T20:15",
+"updatedAt":"2026-12-27T22:24",
 "v":1
 }
