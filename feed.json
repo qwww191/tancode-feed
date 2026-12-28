@@ -1640,6 +1640,21 @@
 "url":"https://shopee.co.th/product/57766351/3731720996",
 "was":139
 },
+"rk-jasozmic":{
+"cat":"gadget",
+"checked":"2026-12-26",
+"days":9,
+"hi":287,
+"img":"https://cf.shopee.co.th/file/th-11134207-81zte-mvfubz9p6fb5d0",
+"lo":79,
+"pct":65,
+"price":79,
+"rating":"4.9",
+"srcName":"1RAKADEE",
+"title":"Jasoz ไมโครโฟนไร้สาย UHF ชาร์จได้ รุ่น K104",
+"url":"https://shopee.co.th/product/1207897148/27160487914",
+"was":228
+},
 "rk-jayfai":{
 "cat":"food",
 "checked":"2026-12-26",
@@ -1668,6 +1683,21 @@
 "title":"Logitech K650 คีย์บอร์ดไร้สาย มีที่วางมือ",
 "url":"https://shopee.co.th/product/158113227/21946286710",
 "was":2590
+},
+"rk-kawes":{
+"cat":"other",
+"checked":"2026-12-26",
+"days":7,
+"hi":1484,
+"img":"https://cf.shopee.co.th/file/th-11134207-81ztc-mo6j5d10wq2r92",
+"lo":1187,
+"pct":46,
+"price":1187,
+"rating":"4.9",
+"srcName":"1RAKADEE",
+"title":"KAWES 807 เปียโนไฟฟ้าพับได้ (มีรุ่น 61 และ 88 คีย์)",
+"url":"https://shopee.co.th/product/1579732611/50560431124",
+"was":2198
 },
 "rk-kidtee":{
 "cat":"baby",
@@ -1739,6 +1769,21 @@
 "title":"ไส้กรอง Xiaomi Mi Air Purifier 2S 2C 2H Pro 3C 3H (มี RFID)",
 "url":"https://shopee.co.th/product/178157952/8538385602",
 "was":994
+},
+"rk-mifilterpm":{
+"cat":"appliance",
+"checked":"2026-12-26",
+"days":8,
+"hi":799,
+"img":"https://cf.shopee.co.th/file/sg-11134201-82589-mx3t2s2o7jtpea",
+"lo":649,
+"pct":59,
+"price":649,
+"rating":"4.9",
+"srcName":"1RAKADEE",
+"title":"ไส้กรองเครื่องฟอกอากาศ Xiaomi กรอง PM0.1 (เลือกรุ่นให้ตรงเครื่อง)",
+"url":"https://shopee.co.th/product/53897635/5216864699",
+"was":1599
 },
 "rk-pad":{
 "cat":"baby",
@@ -2096,6 +2141,6 @@
 "until":"2026-12-31T00:00"
 }
 },
-"updatedAt":"2026-12-28T12:14",
+"updatedAt":"2026-12-28T18:14",
 "v":1
 }
