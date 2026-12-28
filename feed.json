@@ -1,5 +1,50 @@
 {
 "codes":{
+"adidas-25":{
+"cat":"shop",
+"checked":"2026-12-24",
+"end":"2026-12-31T23:59",
+"how":"กดเก็บโค้ดในหน้าร้าน adidas Official Store ในแอป Shopee",
+"min":1500,
+"note":"เฉพาะสินค้าที่ร้าน adidas Official Store กำหนด บางรุ่นใหม่ไม่ร่วม ต้นทางไม่ระบุเพดานส่วนลด ดูยอดสุทธิก่อนจ่าย",
+"src":"https://toplistplus.com/adidas-shopee-code-december-2026/",
+"srcName":"toplistplus",
+"start":"2026-12-23T00:00",
+"title":"ร้าน adidas ลด 25%",
+"trust":"seen",
+"type":"percent",
+"value":25
+},
+"adidas-35":{
+"cat":"shop",
+"checked":"2026-12-24",
+"end":"2026-12-31T23:59",
+"how":"กดเก็บโค้ดในหน้าร้าน adidas Official Store ในแอป Shopee",
+"min":2000,
+"note":"เฉพาะสินค้าที่ร้าน adidas Official Store กำหนด บางรุ่นใหม่ไม่ร่วม ต้นทางไม่ระบุเพดานส่วนลด ดูยอดสุทธิก่อนจ่าย",
+"src":"https://toplistplus.com/adidas-shopee-code-december-2026/",
+"srcName":"toplistplus",
+"start":"2026-12-23T00:00",
+"title":"ร้าน adidas ลด 35%",
+"trust":"seen",
+"type":"percent",
+"value":35
+},
+"adidas-40":{
+"cat":"shop",
+"checked":"2026-12-24",
+"end":"2026-12-31T23:59",
+"how":"กดเก็บโค้ดในหน้าร้าน adidas Official Store ในแอป Shopee",
+"min":2500,
+"note":"เฉพาะสินค้าที่ร้าน adidas Official Store กำหนด บางรุ่นใหม่ไม่ร่วม ต้นทางไม่ระบุเพดานส่วนลด ดูยอดสุทธิก่อนจ่าย",
+"src":"https://toplistplus.com/adidas-shopee-code-december-2026/",
+"srcName":"toplistplus",
+"start":"2026-12-23T00:00",
+"title":"ร้าน adidas ลด 40%",
+"trust":"seen",
+"type":"percent",
+"value":40
+},
 "fly-10":{
 "cap":2000,
 "cat":"travel",
@@ -150,7 +195,7 @@
 "ktc-apple12":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-27",
+"checked":"2026-12-28",
 "code":"KTCAP12",
 "end":"2026-12-31T23:59",
 "min":40000,
@@ -166,7 +211,7 @@
 "ktc-inst":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-27",
+"checked":"2026-12-28",
 "end":"2026-12-31T23:59",
 "link":"https://shopee.co.th/m/partnership-vouchers-rewards",
 "min":11500,
@@ -182,7 +227,7 @@
 "ktc-mall":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-27",
+"checked":"2026-12-28",
 "end":"2026-12-31T23:59",
 "link":"https://shopee.co.th/m/psh-partnership#shopeemallvc",
 "min":2000,
@@ -198,7 +243,7 @@
 "ktc-mall-visa":{
 "card":"ktc-visa",
 "cat":"shop",
-"checked":"2026-12-27",
+"checked":"2026-12-28",
 "end":"2026-12-31T23:59",
 "link":"https://shopee.co.th/m/psh-partnership#shopeemallvc",
 "min":3300,
@@ -214,7 +259,7 @@
 "ktc-mc80":{
 "card":"ktc-mc",
 "cat":"shop",
-"checked":"2026-12-27",
+"checked":"2026-12-28",
 "end":"2026-12-31T23:59",
 "how":"ไม่ต้องใช้โค้ด จ่ายด้วยบัตร KTC Mastercard",
 "min":800,
@@ -246,7 +291,7 @@
 "ktc-prem12":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-27",
+"checked":"2026-12-28",
 "code":"KTCPREM12",
 "end":"2026-12-31T23:59",
 "min":2500,
@@ -262,7 +307,7 @@
 "ktc-wed":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-27",
+"checked":"2026-12-28",
 "code":"KTCWED",
 "dow":[
 3
@@ -281,7 +326,7 @@
 "ktc12":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-27",
+"checked":"2026-12-28",
 "code":"KTC12",
 "end":"2026-12-31T23:59",
 "min":1400,
@@ -297,7 +342,7 @@
 "ktc12h":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-27",
+"checked":"2026-12-28",
 "code":"KTC12H",
 "end":"2026-12-31T23:59",
 "min":25000,
@@ -313,7 +358,7 @@
 "ktc12hh":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-27",
+"checked":"2026-12-28",
 "code":"KTC12HH",
 "end":"2026-12-31T23:59",
 "min":40000,
@@ -329,7 +374,7 @@
 "ktcupi01":{
 "card":"ktc-upi",
 "cat":"shop",
-"checked":"2026-12-27",
+"checked":"2026-12-28",
 "code":"KTCUPI01",
 "end":"2027-01-31T23:59",
 "min":1200,
@@ -345,7 +390,7 @@
 "ktcupi01h":{
 "card":"ktc-upi",
 "cat":"shop",
-"checked":"2026-12-27",
+"checked":"2026-12-28",
 "code":"KTCUPI01H",
 "end":"2027-01-31T23:59",
 "min":8000,
@@ -361,7 +406,7 @@
 "ktcupi12":{
 "card":"ktc-upi",
 "cat":"shop",
-"checked":"2026-12-27",
+"checked":"2026-12-28",
 "code":"KTCUPI12",
 "end":"2026-12-31T23:59",
 "min":1200,
@@ -377,7 +422,7 @@
 "ktcupi12h":{
 "card":"ktc-upi",
 "cat":"shop",
-"checked":"2026-12-27",
+"checked":"2026-12-28",
 "code":"KTCUPI12H",
 "end":"2026-12-31T23:59",
 "min":8000,
@@ -520,6 +565,9 @@
 "b-21071698261":{
 "cat":"food",
 "checked":"2026-12-26",
+"days":3,
+"hi":160,
+"lo":160,
 "pct":62,
 "price":160,
 "rating":"4.9",
@@ -673,6 +721,9 @@
 "b-24710836004":{
 "cat":"fashion",
 "checked":"2026-12-26",
+"days":9,
+"hi":855,
+"lo":855,
 "pct":64,
 "price":855,
 "rating":"4.9",
@@ -684,6 +735,9 @@
 "b-26081636168":{
 "cat":"fashion",
 "checked":"2026-12-26",
+"days":3,
+"hi":123,
+"lo":122,
 "pct":79,
 "price":123,
 "rating":"4.9",
@@ -709,6 +763,9 @@
 "b-26628789371":{
 "cat":"fashion",
 "checked":"2026-12-26",
+"days":5,
+"hi":174,
+"lo":162,
 "pct":50,
 "price":166,
 "rating":"4.9",
@@ -1070,6 +1127,9 @@
 "b-7730064870":{
 "cat":"food",
 "checked":"2026-12-26",
+"days":8,
+"hi":250,
+"lo":245,
 "pct":59,
 "price":245,
 "rating":"5.0",
@@ -1611,6 +1671,21 @@
 "url":"https://shopee.co.th/product/1915738756/43734140113",
 "was":200
 },
+"rk-gqsoft":{
+"cat":"fashion",
+"checked":"2026-12-26",
+"days":7,
+"hi":219,
+"img":"https://cf.shopee.co.th/file/th-11134207-81zto-mgou9g3oav4870",
+"lo":179,
+"pct":63,
+"price":179,
+"rating":"4.9",
+"srcName":"1RAKADEE",
+"title":"GQ Everyday Soft Waist กางเกงในเอวนุ่ม",
+"url":"https://shopee.co.th/product/168932539/52250285443",
+"was":490
+},
 "rk-haiermite":{
 "cat":"appliance",
 "checked":"2026-12-26",
@@ -1971,9 +2046,9 @@
 "url":"https://shopee.co.th/product/389528981/48855479732"
 },
 "x-17ultra-adv":{
-"asof":"เช็ก 27 ธ.ค.",
+"asof":"เช็ก 28 ธ.ค.",
 "cat":"phone",
-"checked":"2026-12-27",
+"checked":"2026-12-28",
 "hi":44990,
 "pic":"48855479732",
 "price":39999,
@@ -2141,6 +2216,6 @@
 "until":"2026-12-31T00:00"
 }
 },
-"updatedAt":"2026-12-28T18:14",
+"updatedAt":"2026-12-28T20:16",
 "v":1
 }
