@@ -1582,6 +1582,21 @@
 "url":"https://shopee.co.th/product/1396544448/57815536468",
 "was":6999
 },
+"rk-drpongmag":{
+"cat":"health",
+"checked":"2026-12-26",
+"days":9,
+"hi":349,
+"img":"https://cf.shopee.co.th/file/th-11134207-81zti-mx1aiophr57620",
+"lo":308,
+"pct":56,
+"price":308,
+"rating":"4.9",
+"srcName":"1RAKADEE",
+"title":"Dr.PONG Mag 350 mg แมกนีเซียม",
+"url":"https://shopee.co.th/product/6583190/50716615737",
+"was":700
+},
 "rk-glove":{
 "cat":"tools",
 "checked":"2026-12-26",
@@ -1667,6 +1682,21 @@
 "title":"Dekkry Baby เสื้อยืดเด็กลายคริสต์มาส",
 "url":"https://shopee.co.th/product/1445575451/51770634785",
 "was":197
+},
+"rk-leafblower":{
+"cat":"tools",
+"checked":"2026-12-26",
+"days":9,
+"hi":588,
+"img":"https://cf.shopee.co.th/file/th-11134207-81ztn-mphl3orkw6bl25",
+"lo":288,
+"pct":80,
+"price":288,
+"rating":"4.9",
+"srcName":"1RAKADEE",
+"title":"เครื่องเป่าลมไร้สาย แบตลิเธียม เป่าใบไม้และเป่าฝุ่นคอม",
+"url":"https://shopee.co.th/product/1704691316/51812237725",
+"was":1450
 },
 "rk-led300":{
 "cat":"home",
@@ -2066,6 +2096,6 @@
 "until":"2026-12-31T00:00"
 }
 },
-"updatedAt":"2026-12-28T08:15",
+"updatedAt":"2026-12-28T12:14",
 "v":1
 }
