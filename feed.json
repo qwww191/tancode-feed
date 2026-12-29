@@ -80,7 +80,7 @@
 "gsbtue":{
 "card":"gsb",
 "cat":"shop",
-"checked":"2026-12-28",
+"checked":"2026-12-29",
 "code":"GSBTUE",
 "dow":[
 2
@@ -99,7 +99,7 @@
 "kfv-feb150":{
 "card":"kfv",
 "cat":"shop",
-"checked":"2026-12-28",
+"checked":"2026-12-29",
 "code":"KFVFEB150",
 "end":"2027-02-28T23:59",
 "min":1200,
@@ -115,7 +115,7 @@
 "kfv-feb350":{
 "card":"kfv",
 "cat":"shop",
-"checked":"2026-12-28",
+"checked":"2026-12-29",
 "code":"KFVFEB350",
 "end":"2027-02-28T23:59",
 "min":3000,
@@ -131,7 +131,7 @@
 "kfv-jan150":{
 "card":"kfv",
 "cat":"shop",
-"checked":"2026-12-28",
+"checked":"2026-12-29",
 "code":"KFVJAN150",
 "end":"2027-01-31T23:59",
 "min":1200,
@@ -147,7 +147,7 @@
 "kfv-jan350":{
 "card":"kfv",
 "cat":"shop",
-"checked":"2026-12-28",
+"checked":"2026-12-29",
 "code":"KFVJAN350",
 "end":"2027-01-31T23:59",
 "min":3000,
@@ -163,7 +163,7 @@
 "kfv-mar150":{
 "card":"kfv",
 "cat":"shop",
-"checked":"2026-12-28",
+"checked":"2026-12-29",
 "code":"KFVMAR150",
 "end":"2027-03-31T23:59",
 "min":1200,
@@ -179,7 +179,7 @@
 "kfv-mar350":{
 "card":"kfv",
 "cat":"shop",
-"checked":"2026-12-28",
+"checked":"2026-12-29",
 "code":"KFVMAR350",
 "end":"2027-03-31T23:59",
 "min":3000,
@@ -195,7 +195,7 @@
 "ktc-apple12":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-28",
+"checked":"2026-12-29",
 "code":"KTCAP12",
 "end":"2026-12-31T23:59",
 "min":40000,
@@ -211,7 +211,7 @@
 "ktc-inst":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-28",
+"checked":"2026-12-29",
 "end":"2026-12-31T23:59",
 "link":"https://shopee.co.th/m/partnership-vouchers-rewards",
 "min":11500,
@@ -227,7 +227,7 @@
 "ktc-mall":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-28",
+"checked":"2026-12-29",
 "end":"2026-12-31T23:59",
 "link":"https://shopee.co.th/m/psh-partnership#shopeemallvc",
 "min":2000,
@@ -243,7 +243,7 @@
 "ktc-mall-visa":{
 "card":"ktc-visa",
 "cat":"shop",
-"checked":"2026-12-28",
+"checked":"2026-12-29",
 "end":"2026-12-31T23:59",
 "link":"https://shopee.co.th/m/psh-partnership#shopeemallvc",
 "min":3300,
@@ -259,7 +259,7 @@
 "ktc-mc80":{
 "card":"ktc-mc",
 "cat":"shop",
-"checked":"2026-12-28",
+"checked":"2026-12-29",
 "end":"2026-12-31T23:59",
 "how":"ไม่ต้องใช้โค้ด จ่ายด้วยบัตร KTC Mastercard",
 "min":800,
@@ -275,7 +275,7 @@
 "ktc-payday":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-27",
+"checked":"2026-12-29",
 "code":"KTCPAYDAY",
 "end":"2026-12-31T23:59",
 "min":2000,
@@ -291,7 +291,7 @@
 "ktc-prem12":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-28",
+"checked":"2026-12-29",
 "code":"KTCPREM12",
 "end":"2026-12-31T23:59",
 "min":2500,
@@ -307,7 +307,7 @@
 "ktc-wed":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-28",
+"checked":"2026-12-29",
 "code":"KTCWED",
 "dow":[
 3
@@ -326,7 +326,7 @@
 "ktc12":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-28",
+"checked":"2026-12-29",
 "code":"KTC12",
 "end":"2026-12-31T23:59",
 "min":1400,
@@ -342,7 +342,7 @@
 "ktc12h":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-28",
+"checked":"2026-12-29",
 "code":"KTC12H",
 "end":"2026-12-31T23:59",
 "min":25000,
@@ -358,7 +358,7 @@
 "ktc12hh":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-28",
+"checked":"2026-12-29",
 "code":"KTC12HH",
 "end":"2026-12-31T23:59",
 "min":40000,
@@ -374,7 +374,7 @@
 "ktcupi01":{
 "card":"ktc-upi",
 "cat":"shop",
-"checked":"2026-12-28",
+"checked":"2026-12-29",
 "code":"KTCUPI01",
 "end":"2027-01-31T23:59",
 "min":1200,
@@ -390,7 +390,7 @@
 "ktcupi01h":{
 "card":"ktc-upi",
 "cat":"shop",
-"checked":"2026-12-28",
+"checked":"2026-12-29",
 "code":"KTCUPI01H",
 "end":"2027-01-31T23:59",
 "min":8000,
@@ -406,7 +406,7 @@
 "ktcupi12":{
 "card":"ktc-upi",
 "cat":"shop",
-"checked":"2026-12-28",
+"checked":"2026-12-29",
 "code":"KTCUPI12",
 "end":"2026-12-31T23:59",
 "min":1200,
@@ -422,7 +422,7 @@
 "ktcupi12h":{
 "card":"ktc-upi",
 "cat":"shop",
-"checked":"2026-12-28",
+"checked":"2026-12-29",
 "code":"KTCUPI12H",
 "end":"2026-12-31T23:59",
 "min":8000,
@@ -1140,8 +1140,8 @@
 },
 "p-a08":{
 "cat":"phone",
-"checked":"2026-12-26",
-"days":6,
+"checked":"2026-12-27",
+"days":7,
 "hi":5565,
 "lo":5465,
 "pct":61,
@@ -2046,9 +2046,9 @@
 "url":"https://shopee.co.th/product/389528981/48855479732"
 },
 "x-17ultra-adv":{
-"asof":"เช็ก 28 ธ.ค.",
+"asof":"เช็ก 29 ธ.ค.",
 "cat":"phone",
-"checked":"2026-12-28",
+"checked":"2026-12-29",
 "hi":44990,
 "pic":"48855479732",
 "price":39999,
@@ -2060,7 +2060,7 @@
 "x-17ultra-jm":{
 "asof":"ต้นทางไม่ระบุวันที่",
 "cat":"phone",
-"checked":"2026-12-27",
+"checked":"2026-12-29",
 "hi":44990,
 "pic":"48855479732",
 "price":39990,
