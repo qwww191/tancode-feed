@@ -288,6 +288,22 @@
 "type":"baht",
 "value":500
 },
+"ktc-mc225":{
+"card":"ktc-mc",
+"cat":"shop",
+"checked":"2026-12-29",
+"end":"2026-12-31T23:59",
+"how":"เก็บคูปองในหน้าโปรธนาคารในแอป Shopee แล้วเลือกคูปอง Mastercard ตอนจ่าย",
+"min":1500,
+"note":"เฉพาะร้าน Shopee Mall 1 ครั้งต่อบัตรต่อเดือน จำนวนจำกัด อาจเต็มแล้ว ใช้ไม่ได้กับสินค้าดิจิทัล ตั๋ว บัตรกำนัล นมผงสูตร 1-2 ทอง เพชร",
+"src":"https://www.ktc.co.th/promotion/online-shopping-services/online-shopping/shopee-mastercard",
+"srcName":"KTC",
+"start":"2026-07-15T00:00",
+"title":"KTC Mastercard ร้าน Shopee Mall",
+"trust":"official",
+"type":"baht",
+"value":225
+},
 "ktc-mc80":{
 "card":"ktc-mc",
 "cat":"shop",
@@ -1314,6 +1330,38 @@
 "url":"https://shopee.co.th/product/561847735/55751444047",
 "was":1700
 },
+"p-dotcase":{
+"cat":"phoneacc",
+"checked":"2026-12-29",
+"days":10,
+"hi":21,
+"img":"https://cf.shopee.co.th/file/sg-11134201-82630-mkdjolmcz6kgd2",
+"lo":18,
+"pct":74,
+"price":18,
+"rating":"4.9",
+"shop":"Velvra",
+"srcName":"1RAKADEE",
+"title":"เคส iPhone ลายจุดมอนชิชิ (เลือกรุ่นได้)",
+"url":"https://shopee.co.th/product/1458177544/43578614499",
+"was":69
+},
+"p-dustplug":{
+"cat":"phoneacc",
+"checked":"2026-12-29",
+"days":7,
+"hi":16,
+"img":"https://cf.shopee.co.th/file/th-11134207-81ztf-mnjglulki1hd45",
+"lo":13,
+"pct":71,
+"price":13,
+"rating":"4.8",
+"shop":"guqichid",
+"srcName":"1RAKADEE",
+"title":"จุกกันฝุ่นรูชาร์จมือถือ Android / iPhone",
+"url":"https://shopee.co.th/product/1357983769/29888695490",
+"was":45
+},
 "p-eloop":{
 "cat":"phoneacc",
 "checked":"2026-12-26",
@@ -1359,6 +1407,22 @@
 "title":"GOOJODOQ พาวเวอร์แบงก์ 10000mAh 22.5W",
 "url":"https://shopee.co.th/product/1505570169/50055798798",
 "was":838
+},
+"p-hdoorstrap":{
+"cat":"phoneacc",
+"checked":"2026-12-29",
+"days":8,
+"hi":417,
+"img":"https://cf.shopee.co.th/file/sg-11134201-821ex-mgqdvtq5x8uid6",
+"lo":364,
+"pct":72,
+"price":364,
+"rating":"4.9",
+"shop":"HdoorLink Official Store",
+"srcName":"1RAKADEE",
+"title":"HdoorLink สายสะพายแม่เหล็กสำหรับมือถือ",
+"url":"https://shopee.co.th/product/323624414/50550923579",
+"was":1300
 },
 "p-hot70":{
 "cat":"phone",
@@ -2377,6 +2441,6 @@
 "until":"2026-12-31T00:00"
 }
 },
-"updatedAt":"2026-12-29T12:14",
+"updatedAt":"2026-12-29T18:14",
 "v":1
 }
