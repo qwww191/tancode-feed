@@ -96,6 +96,38 @@
 "type":"baht",
 "value":200
 },
+"kfv-dec150":{
+"card":"kfv",
+"cat":"shop",
+"checked":"2026-12-29",
+"code":"KFVDEC150",
+"end":"2026-12-31T23:59",
+"min":1200,
+"note":"มี 455 สิทธิ์ ปล่อยตั้งแต่ 1 ธ.ค. อาจเต็มแล้ว 1 ครั้งต่อคนต่อโค้ด จ่ายด้วยบัตรกรุงศรีเฟิร์สช้อยส์ วีซ่า แพลทินัม ใช้ไม่ได้กับตั๋ว บัตรกำนัล นมผงสูตร 1-2 ทอง เพชร",
+"src":"https://www.firstchoice.co.th/promotion/shopee-credit-card",
+"srcName":"กรุงศรีเฟิร์สช้อยส์",
+"start":"2026-12-01T00:00",
+"title":"กรุงศรีเฟิร์สช้อยส์ วีซ่า เดือน ธ.ค.",
+"trust":"official",
+"type":"baht",
+"value":150
+},
+"kfv-dec350":{
+"card":"kfv",
+"cat":"shop",
+"checked":"2026-12-29",
+"code":"KFVDEC350",
+"end":"2026-12-31T23:59",
+"min":3000,
+"note":"มี 325 สิทธิ์ ปล่อยตั้งแต่ 1 ธ.ค. อาจเต็มแล้ว 1 ครั้งต่อคนต่อโค้ด จ่ายด้วยบัตรกรุงศรีเฟิร์สช้อยส์ วีซ่า แพลทินัม ใช้ไม่ได้กับตั๋ว บัตรกำนัล นมผงสูตร 1-2 ทอง เพชร",
+"src":"https://www.firstchoice.co.th/promotion/shopee-credit-card",
+"srcName":"กรุงศรีเฟิร์สช้อยส์",
+"start":"2026-12-01T00:00",
+"title":"กรุงศรีเฟิร์สช้อยส์ วีซ่า เดือน ธ.ค.",
+"trust":"official",
+"type":"baht",
+"value":350
+},
 "kfv-feb150":{
 "card":"kfv",
 "cat":"shop",
@@ -370,6 +402,72 @@
 "trust":"official",
 "type":"baht",
 "value":4000
+},
+"ktcfs20-dec":{
+"cap":20,
+"card":"ktc-visa",
+"cat":"food",
+"checked":"2026-12-29",
+"code":"KTCFS20",
+"end":"2026-12-31T23:59",
+"min":200,
+"note":"ลดค่าส่งสูงสุด 20 บาท ไม่ใช่ส่งฟรีทั้งหมด ใช้ได้วันที่ 25 ถึงสิ้นเดือน 2 ครั้งต่อคนต่อเดือน ขั้นต่ำไม่รวมค่าส่ง เฉพาะบัตรเครดิต KTC Visa",
+"src":"https://www.ktc.co.th/promotion/online-shopping-services/food-delivery/shopeefood-delivery-codes",
+"srcName":"KTC",
+"start":"2026-12-25T00:00",
+"title":"KTC Visa ลดค่าส่ง ShopeeFood สูงสุด ฿20",
+"trust":"official",
+"type":"ship",
+"value":20
+},
+"ktcfs20-jan":{
+"cap":20,
+"card":"ktc-visa",
+"cat":"food",
+"checked":"2026-12-29",
+"code":"KTCFS20",
+"end":"2027-01-31T23:59",
+"min":200,
+"note":"ลดค่าส่งสูงสุด 20 บาท ไม่ใช่ส่งฟรีทั้งหมด 2 ครั้งต่อคนต่อเดือน ขั้นต่ำไม่รวมค่าส่ง เฉพาะบัตรเครดิต KTC Visa",
+"src":"https://www.ktc.co.th/promotion/online-shopping-services/food-delivery/shopeefood-delivery-codes",
+"srcName":"KTC",
+"start":"2027-01-25T00:00",
+"title":"KTC Visa ลดค่าส่ง ShopeeFood สูงสุด ฿20 เดือน ม.ค.",
+"trust":"official",
+"type":"ship",
+"value":20
+},
+"ktcspf50-jan":{
+"card":"ktc-visa",
+"cat":"food",
+"checked":"2026-12-29",
+"code":"KTCSPF50",
+"end":"2027-01-24T23:59",
+"min":300,
+"note":"ใช้ได้วันที่ 1-24 ของเดือน 2 ครั้งต่อคนต่อเดือน ขั้นต่ำไม่รวมค่าส่ง เฉพาะบัตรเครดิต KTC Visa",
+"src":"https://www.ktc.co.th/promotion/online-shopping-services/food-delivery/shopeefood-delivery-codes",
+"srcName":"KTC",
+"start":"2027-01-01T00:00",
+"title":"KTC Visa ใช้กับ ShopeeFood เดือน ม.ค.",
+"trust":"official",
+"type":"baht",
+"value":50
+},
+"ktcspfnew":{
+"card":"ktc-visa",
+"cat":"food",
+"checked":"2026-12-29",
+"code":"KTCSPFNEW",
+"end":"2027-01-31T23:59",
+"min":300,
+"note":"เฉพาะคนที่ยังไม่เคยจ่าย ShopeeFood ด้วยบัตร KTC 1 ครั้งตลอดรายการ ขั้นต่ำไม่รวมค่าส่ง เฉพาะบัตรเครดิต KTC Visa",
+"src":"https://www.ktc.co.th/promotion/online-shopping-services/food-delivery/shopeefood-delivery-codes",
+"srcName":"KTC",
+"start":"2026-08-01T00:00",
+"title":"KTC Visa ShopeeFood ลูกค้าใหม่",
+"trust":"official",
+"type":"baht",
+"value":80
 },
 "ktcupi01":{
 "card":"ktc-upi",
@@ -1231,6 +1329,22 @@
 "url":"https://shopee.co.th/product/28426506/5606980067",
 "was":759
 },
+"p-film360":{
+"cat":"phoneacc",
+"checked":"2026-12-29",
+"days":8,
+"hi":29,
+"img":"https://cf.shopee.co.th/file/th-11134207-81zto-mx2bms3dhrtr7b",
+"lo":25,
+"pct":64,
+"price":25,
+"rating":"4.8",
+"shop":"ฟิล์ม 360° Official Store",
+"srcName":"1RAKADEE",
+"title":"ฟิล์มกระจกเต็มจอ iPhone 360° (เลือกรุ่นได้)",
+"url":"https://shopee.co.th/product/273956597/27105999558",
+"was":70
+},
 "p-gjd":{
 "cat":"phoneacc",
 "checked":"2026-12-26",
@@ -1335,6 +1449,22 @@
 "url":"https://shopee.co.th/product/180188941/57805610451",
 "was":8499
 },
+"p-orsens11":{
+"cat":"phoneacc",
+"checked":"2026-12-29",
+"days":7,
+"hi":142,
+"img":"https://cf.shopee.co.th/file/sg-11134201-8258a-mx2lpylpoidv4d",
+"lo":109,
+"pct":66,
+"price":109,
+"rating":"4.9",
+"shop":"Orsen & Eloop Thailand",
+"srcName":"1RAKADEE",
+"title":"Orsen by Eloop S11 สายชาร์จเร็ว (C to C 60W / L Cable 20W)",
+"url":"https://shopee.co.th/product/28426506/905480383",
+"was":319
+},
 "p-p4l":{
 "cat":"phone",
 "checked":"2026-12-26",
@@ -1416,6 +1546,22 @@
 "title":"Samsung Galaxy S26 Ultra",
 "url":"https://shopee.co.th/product/1431939058/27386468557",
 "was":66000
+},
+"p-snapcase":{
+"cat":"phoneacc",
+"checked":"2026-12-29",
+"days":7,
+"hi":22,
+"img":"https://cf.shopee.co.th/file/sg-11134201-81zvm-mn5kagvq37rca4",
+"lo":14,
+"pct":80,
+"price":14,
+"rating":"4.8",
+"shop":"Snap & Co.",
+"srcName":"1RAKADEE",
+"title":"Snap&Co เคส iPhone ลายดอกไม้ (เลือกรุ่นได้)",
+"url":"https://shopee.co.th/product/1578033434/44080141678",
+"was":69
 },
 "p-timi":{
 "cat":"phone",
@@ -2002,6 +2148,21 @@
 "url":"https://shopee.co.th/product/1475602767/44378885873",
 "was":259
 },
+"rk-usbclan":{
+"cat":"gadget",
+"checked":"2026-12-29",
+"days":3,
+"hi":142,
+"img":"https://cf.shopee.co.th/file/cn-11134207-820l4-mstiddjmns3rf9",
+"lo":65,
+"pct":20,
+"price":74,
+"rating":"4.8",
+"srcName":"1RAKADEE",
+"title":"อะแดปเตอร์ USB 3.0 / USB-C เป็นสายแลน 1000Mbps",
+"url":"https://shopee.co.th/product/293677763/28225395963",
+"was":93
+},
 "rk-usbhub":{
 "cat":"gadget",
 "checked":"2026-12-26",
@@ -2216,6 +2377,6 @@
 "until":"2026-12-31T00:00"
 }
 },
-"updatedAt":"2026-12-28T20:16",
+"updatedAt":"2026-12-29T12:14",
 "v":1
 }
