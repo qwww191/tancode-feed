@@ -1471,8 +1471,8 @@
 },
 "p-hot70":{
 "cat":"phone",
-"checked":"2026-12-29",
-"days":8,
+"checked":"2026-12-30",
+"days":9,
 "hi":6999,
 "lo":6443,
 "pct":19,
@@ -1564,8 +1564,8 @@
 },
 "p-n80":{
 "cat":"phone",
-"checked":"2026-12-26",
-"days":3,
+"checked":"2026-12-30",
+"days":5,
 "hi":6499,
 "lo":6499,
 "pct":24,
@@ -1825,6 +1825,21 @@
 "url":"https://shopee.co.th/product/984058892/25856533935",
 "was":109999
 },
+"rk-3dpen":{
+"cat":"toy",
+"checked":"2026-12-30",
+"days":4,
+"hi":376,
+"img":"https://cf.shopee.co.th/file/sg-11134201-81ztc-mj1bicfnvw8xa9",
+"lo":108,
+"pct":64,
+"price":108,
+"rating":"4.9",
+"srcName":"1RAKADEE",
+"title":"ปากกา 3D Pen สำหรับเด็กและผู้ใหญ่",
+"url":"https://shopee.co.th/product/258833642/44027713907",
+"was":299
+},
 "rk-banana":{
 "cat":"food",
 "checked":"2026-12-26",
@@ -1922,6 +1937,21 @@
 "title":"BEAUTILAB คอนซีลเลอร์และคอเรคเตอร์พีช",
 "url":"https://shopee.co.th/product/6583190/25513287365",
 "was":500
+},
+"rk-cosrx6pep":{
+"cat":"beauty",
+"checked":"2026-12-30",
+"days":3,
+"hi":510,
+"img":"https://cf.shopee.co.th/file/sg-11134201-824hv-mfnitfbt6ej2d3",
+"lo":170,
+"pct":57,
+"price":170,
+"rating":"4.9",
+"srcName":"1RAKADEE",
+"title":"COSRX 6 Peptide เซรั่มบูสเตอร์ (มีขนาด 30 และ 150 มล. ให้เลือก)",
+"url":"https://shopee.co.th/product/1086742330/24915619800",
+"was":399
 },
 "rk-cushion":{
 "cat":"beauty",
@@ -2052,6 +2082,21 @@
 "title":"JASON ลูกบอลบริหารมือ สีแดง",
 "url":"https://shopee.co.th/product/57766351/3731720996",
 "was":139
+},
+"rk-ibedpillow":{
+"cat":"home",
+"checked":"2026-12-30",
+"days":4,
+"hi":1150,
+"img":"https://cf.shopee.co.th/file/sg-11134201-825ao-mx46wus455p526",
+"lo":419,
+"pct":68,
+"price":419,
+"rating":"4.9",
+"srcName":"1RAKADEE",
+"title":"ibed หมอนขนห่านเทียม กันไรฝุ่น",
+"url":"https://shopee.co.th/product/206370680/6639240053",
+"was":1300
 },
 "rk-jasozmic":{
 "cat":"gadget",
@@ -2271,17 +2316,17 @@
 },
 "rk-seaways":{
 "cat":"home",
-"checked":"2026-12-26",
-"days":7,
+"checked":"2026-12-30",
+"days":9,
 "hi":145,
-"lo":122,
-"pct":56,
-"price":122,
+"lo":73,
+"pct":59,
+"price":73,
 "rating":"4.8",
 "srcName":"1RAKADEE",
 "title":"Seaways โฟมขจัดคราบห้องน้ำ 480 กรัม",
 "url":"https://shopee.co.th/product/1217574832/56108470322",
-"was":278
+"was":176
 },
 "rk-shabu":{
 "cat":"food",
@@ -2429,9 +2474,9 @@
 "url":"https://shopee.co.th/product/389528981/48855479732"
 },
 "x-17ultra-adv":{
-"asof":"เช็ก 29 ธ.ค.",
+"asof":"เช็ก 30 ธ.ค.",
 "cat":"phone",
-"checked":"2026-12-29",
+"checked":"2026-12-30",
 "hi":44990,
 "pic":"48855479732",
 "price":39999,
@@ -2588,6 +2633,6 @@
 "until":"2026-12-31T00:00"
 }
 },
-"updatedAt":"2026-12-30T18:14",
+"updatedAt":"2026-12-30T20:16",
 "v":1
 }
