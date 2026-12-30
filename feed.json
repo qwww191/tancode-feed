@@ -77,24 +77,21 @@
 "type":"percent",
 "value":15
 },
-"gsbtue":{
+"gsbpayday":{
 "card":"gsb",
 "cat":"shop",
-"checked":"2026-12-29",
-"code":"GSBTUE",
-"dow":[
-2
-],
-"end":"2026-12-29T23:59",
-"min":1200,
-"note":"วันละ 100 สิทธิ์ 1 ครั้งต่อคนต่อสัปดาห์ บัตรเครดิตออมสินทุกประเภท อังคารที่ 29 ธ.ค. เป็นรอบสุดท้ายของรายการนี้",
-"src":"https://www.gsb.or.th/promotions/shopee-tue69/",
+"checked":"2026-12-30",
+"code":"GSBPAYDAY",
+"end":"2026-12-31T23:59",
+"min":1000,
+"note":"มี 200 โค้ดตลอดรายการ อาจเต็มแล้ว 1 ครั้งต่อคน บัตรเครดิตออมสินทุกประเภท ใช้ไม่ได้กับตั๋ว บัตรกำนัล บัตรเติมเกม ทอง นมผงสูตร 1-2",
+"src":"https://www.gsb.or.th/promotions/shopee-payday-25dec69/",
 "srcName":"ธนาคารออมสิน",
-"start":"2026-01-06T00:00",
-"title":"ออมสิน ทุกวันอังคาร",
+"start":"2026-12-25T00:00",
+"title":"ออมสิน Payday ปลายเดือน",
 "trust":"official",
 "type":"baht",
-"value":200
+"value":250
 },
 "kfv-dec150":{
 "card":"kfv",
@@ -131,7 +128,7 @@
 "kfv-feb150":{
 "card":"kfv",
 "cat":"shop",
-"checked":"2026-12-29",
+"checked":"2026-12-30",
 "code":"KFVFEB150",
 "end":"2027-02-28T23:59",
 "min":1200,
@@ -147,7 +144,7 @@
 "kfv-feb350":{
 "card":"kfv",
 "cat":"shop",
-"checked":"2026-12-29",
+"checked":"2026-12-30",
 "code":"KFVFEB350",
 "end":"2027-02-28T23:59",
 "min":3000,
@@ -163,7 +160,7 @@
 "kfv-jan150":{
 "card":"kfv",
 "cat":"shop",
-"checked":"2026-12-29",
+"checked":"2026-12-30",
 "code":"KFVJAN150",
 "end":"2027-01-31T23:59",
 "min":1200,
@@ -179,7 +176,7 @@
 "kfv-jan350":{
 "card":"kfv",
 "cat":"shop",
-"checked":"2026-12-29",
+"checked":"2026-12-30",
 "code":"KFVJAN350",
 "end":"2027-01-31T23:59",
 "min":3000,
@@ -195,7 +192,7 @@
 "kfv-mar150":{
 "card":"kfv",
 "cat":"shop",
-"checked":"2026-12-29",
+"checked":"2026-12-30",
 "code":"KFVMAR150",
 "end":"2027-03-31T23:59",
 "min":1200,
@@ -211,7 +208,7 @@
 "kfv-mar350":{
 "card":"kfv",
 "cat":"shop",
-"checked":"2026-12-29",
+"checked":"2026-12-30",
 "code":"KFVMAR350",
 "end":"2027-03-31T23:59",
 "min":3000,
@@ -227,7 +224,7 @@
 "ktc-apple12":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-29",
+"checked":"2026-12-30",
 "code":"KTCAP12",
 "end":"2026-12-31T23:59",
 "min":40000,
@@ -243,7 +240,7 @@
 "ktc-inst":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-29",
+"checked":"2026-12-30",
 "end":"2026-12-31T23:59",
 "link":"https://shopee.co.th/m/partnership-vouchers-rewards",
 "min":11500,
@@ -259,7 +256,7 @@
 "ktc-mall":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-29",
+"checked":"2026-12-30",
 "end":"2026-12-31T23:59",
 "link":"https://shopee.co.th/m/psh-partnership#shopeemallvc",
 "min":2000,
@@ -275,7 +272,7 @@
 "ktc-mall-visa":{
 "card":"ktc-visa",
 "cat":"shop",
-"checked":"2026-12-29",
+"checked":"2026-12-30",
 "end":"2026-12-31T23:59",
 "link":"https://shopee.co.th/m/psh-partnership#shopeemallvc",
 "min":3300,
@@ -307,7 +304,7 @@
 "ktc-mc80":{
 "card":"ktc-mc",
 "cat":"shop",
-"checked":"2026-12-29",
+"checked":"2026-12-30",
 "end":"2026-12-31T23:59",
 "how":"ไม่ต้องใช้โค้ด จ่ายด้วยบัตร KTC Mastercard",
 "min":800,
@@ -323,7 +320,7 @@
 "ktc-payday":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-29",
+"checked":"2026-12-30",
 "code":"KTCPAYDAY",
 "end":"2026-12-31T23:59",
 "min":2000,
@@ -339,7 +336,7 @@
 "ktc-prem12":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-29",
+"checked":"2026-12-30",
 "code":"KTCPREM12",
 "end":"2026-12-31T23:59",
 "min":2500,
@@ -355,7 +352,7 @@
 "ktc-wed":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-29",
+"checked":"2026-12-30",
 "code":"KTCWED",
 "dow":[
 3
@@ -374,7 +371,7 @@
 "ktc12":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-29",
+"checked":"2026-12-30",
 "code":"KTC12",
 "end":"2026-12-31T23:59",
 "min":1400,
@@ -390,7 +387,7 @@
 "ktc12h":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-29",
+"checked":"2026-12-30",
 "code":"KTC12H",
 "end":"2026-12-31T23:59",
 "min":25000,
@@ -406,7 +403,7 @@
 "ktc12hh":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-29",
+"checked":"2026-12-30",
 "code":"KTC12HH",
 "end":"2026-12-31T23:59",
 "min":40000,
@@ -488,7 +485,7 @@
 "ktcupi01":{
 "card":"ktc-upi",
 "cat":"shop",
-"checked":"2026-12-29",
+"checked":"2026-12-30",
 "code":"KTCUPI01",
 "end":"2027-01-31T23:59",
 "min":1200,
@@ -504,7 +501,7 @@
 "ktcupi01h":{
 "card":"ktc-upi",
 "cat":"shop",
-"checked":"2026-12-29",
+"checked":"2026-12-30",
 "code":"KTCUPI01H",
 "end":"2027-01-31T23:59",
 "min":8000,
@@ -520,7 +517,7 @@
 "ktcupi12":{
 "card":"ktc-upi",
 "cat":"shop",
-"checked":"2026-12-29",
+"checked":"2026-12-30",
 "code":"KTCUPI12",
 "end":"2026-12-31T23:59",
 "min":1200,
@@ -536,7 +533,7 @@
 "ktcupi12h":{
 "card":"ktc-upi",
 "cat":"shop",
-"checked":"2026-12-29",
+"checked":"2026-12-30",
 "code":"KTCUPI12H",
 "end":"2026-12-31T23:59",
 "min":8000,
@@ -586,7 +583,7 @@
 "xudec":{
 "card":"xu",
 "cat":"shop",
-"checked":"2026-12-28",
+"checked":"2026-12-30",
 "code":"XUDEC",
 "end":"2026-12-31T23:59",
 "min":1000,
@@ -1377,6 +1374,22 @@
 "url":"https://shopee.co.th/product/28426506/5606980067",
 "was":759
 },
+"p-eloops51":{
+"cat":"phoneacc",
+"checked":"2026-12-30",
+"days":5,
+"hi":189,
+"img":"https://cf.shopee.co.th/file/th-11134207-81ztf-mqilww0xfua704",
+"lo":59,
+"pct":61,
+"price":59,
+"rating":"4.9",
+"shop":"Eloop&Orsen",
+"srcName":"1RAKADEE",
+"title":"Eloop S51 สายชาร์จ Type-C ไป iPhone (Lightning) 20W",
+"url":"https://shopee.co.th/product/1090527652/19794193796",
+"was":150
+},
 "p-film360":{
 "cat":"phoneacc",
 "checked":"2026-12-29",
@@ -1501,6 +1514,22 @@
 "url":"https://shopee.co.th/product/1032712715/42335553133",
 "was":299
 },
+"p-moovcs15":{
+"cat":"phoneacc",
+"checked":"2026-12-30",
+"days":4,
+"hi":160,
+"img":"https://cf.shopee.co.th/file/sg-11134201-82583-mx2mppoxl5hz79",
+"lo":80,
+"pct":78,
+"price":80,
+"rating":"4.8",
+"shop":"Moov Thailand",
+"srcName":"1RAKADEE",
+"title":"Moov CS15 เคสแม่เหล็ก iPhone 11-14 (เลือกรุ่นได้)",
+"url":"https://shopee.co.th/product/30950658/56350963954",
+"was":359
+},
 "p-n80":{
 "cat":"phone",
 "checked":"2026-12-26",
@@ -1515,6 +1544,22 @@
 "title":"realme Note 80 4/64GB",
 "url":"https://shopee.co.th/product/180188941/57805610451",
 "was":8499
+},
+"p-orsens10":{
+"cat":"phoneacc",
+"checked":"2026-12-30",
+"days":7,
+"hi":91,
+"img":"https://cf.shopee.co.th/file/sg-11134201-825b1-mx2lscaaevb48b",
+"lo":69,
+"pct":83,
+"price":69,
+"rating":"4.9",
+"shop":"Orsen & Eloop Thailand",
+"srcName":"1RAKADEE",
+"title":"Orsen by Eloop S10 สายชาร์จ (C to C 3A / L Cable 2.4A)",
+"url":"https://shopee.co.th/product/28426506/22441327049",
+"was":399
 },
 "p-orsens11":{
 "cat":"phoneacc",
@@ -1744,17 +1789,17 @@
 },
 "rk-cable":{
 "cat":"phoneacc",
-"checked":"2026-12-26",
-"days":6,
-"hi":150,
+"checked":"2026-12-30",
+"days":8,
+"hi":165,
 "lo":69,
-"pct":85,
-"price":76,
+"pct":80,
+"price":165,
 "rating":"4.9",
 "srcName":"1RAKADEE",
 "title":"OSGEER สายชาร์จ USB-C ไป Lightning 20W 2 เส้น",
 "url":"https://shopee.co.th/product/1068293033/43118355824",
-"was":504
+"was":822
 },
 "rk-camp":{
 "cat":"sport",
@@ -2288,7 +2333,7 @@
 "x-17ultra-jm":{
 "asof":"ต้นทางไม่ระบุวันที่",
 "cat":"phone",
-"checked":"2026-12-29",
+"checked":"2026-12-30",
 "hi":44990,
 "pic":"48855479732",
 "price":39990,
@@ -2379,17 +2424,6 @@
 "status":"sure",
 "title":"ใช้โค้ดเดือน ธ.ค. ให้หมดก่อนเที่ยงคืน"
 },
-"gsb-1229":{
-"at":"2026-12-29T00:00",
-"cards":[
-"gsb"
-],
-"kind":"drop",
-"note":"ทั้งวันมีแค่ 100 สิทธิ์ ควรใช้ตั้งแต่เที่ยงคืน",
-"src":"https://www.gsb.or.th/promotions/shopee-tue69/",
-"status":"sure",
-"title":"GSBTUE ลด 200 รอบสุดท้าย"
-},
 "ktcwed-1230":{
 "at":"2026-12-30T00:00",
 "cards":[
@@ -2444,6 +2478,6 @@
 "until":"2026-12-31T00:00"
 }
 },
-"updatedAt":"2026-12-29T20:24",
+"updatedAt":"2026-12-30T08:17",
 "v":1
 }
