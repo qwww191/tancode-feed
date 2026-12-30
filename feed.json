@@ -77,6 +77,22 @@
 "type":"percent",
 "value":15
 },
+"gsbcredit12":{
+"card":"gsb",
+"cat":"food",
+"checked":"2026-12-30",
+"code":"GSBCREDIT12",
+"end":"2026-12-31T23:59",
+"min":280,
+"note":"เดือนละ 530 สิทธิ์ แบ่งเป็นรายวันและเติมทุกเที่ยงคืน 2 สิทธิ์ต่อคนต่อเดือน ขั้นต่ำไม่รวมค่าส่ง เฉพาะบัตรเครดิตออมสิน และร้านที่ร่วมรายการ",
+"src":"https://www.gsb.or.th/promotions/shopeefood69/",
+"srcName":"ธนาคารออมสิน",
+"start":"2026-12-01T00:00",
+"title":"ออมสิน ใช้กับ ShopeeFood เดือน ธ.ค.",
+"trust":"official",
+"type":"baht",
+"value":70
+},
 "gsbpayday":{
 "card":"gsb",
 "cat":"shop",
@@ -1279,6 +1295,22 @@
 "url":"https://shopee.co.th/product/76502199/44719243817",
 "was":3990
 },
+"p-bearstrap":{
+"cat":"phoneacc",
+"checked":"2026-12-30",
+"days":8,
+"hi":15,
+"img":"https://cf.shopee.co.th/file/th-11134207-81ztn-muaeojz7b7y8ea",
+"lo":12,
+"pct":66,
+"price":12,
+"rating":"4.9",
+"shop":"calloteyy",
+"srcName":"1RAKADEE",
+"title":"แผ่นคลิปสแตนเลสรูปหมี สำหรับคล้องสายกับเคสมือถือ",
+"url":"https://shopee.co.th/product/1357981670/41830471614",
+"was":35
+},
 "p-bowcase":{
 "cat":"phoneacc",
 "checked":"2026-12-26",
@@ -2166,6 +2198,21 @@
 "url":"https://shopee.co.th/product/53897635/5216864699",
 "was":1599
 },
+"rk-miphotopaper":{
+"cat":"gadget",
+"checked":"2026-12-30",
+"days":8,
+"hi":779,
+"img":"https://cf.shopee.co.th/file/sg-11134201-82604-mk3am2r1sq2wb9",
+"lo":349,
+"pct":65,
+"price":349,
+"rating":"5.0",
+"srcName":"1RAKADEE",
+"title":"กระดาษโฟโต้ Xiaomi Portable Photo Printer Pro 2×3 นิ้ว 50 แผ่น",
+"url":"https://shopee.co.th/product/850081098/48905628047",
+"was":1000
+},
 "rk-pad":{
 "cat":"baby",
 "checked":"2026-12-26",
@@ -2307,6 +2354,21 @@
 "title":"Zentor กล่องเครื่องมือช่าง",
 "url":"https://shopee.co.th/product/1475602767/44378885873",
 "was":259
+},
+"rk-ugreenhub":{
+"cat":"gadget",
+"checked":"2026-12-30",
+"days":5,
+"hi":2380,
+"img":"https://cf.shopee.co.th/file/th-11134207-81zto-mpaht58xc2dnf5",
+"lo":550,
+"pct":68,
+"price":770,
+"rating":"4.9",
+"srcName":"1RAKADEE",
+"title":"UGREEN ฮับ USB-C 5-in-1 HDMI 4K60Hz PD 100W รุ่น 95189",
+"url":"https://shopee.co.th/product/361518092/44859623868",
+"was":2380
 },
 "rk-usbclan":{
 "cat":"gadget",
@@ -2526,6 +2588,6 @@
 "until":"2026-12-31T00:00"
 }
 },
-"updatedAt":"2026-12-30T12:14",
+"updatedAt":"2026-12-30T18:14",
 "v":1
 }
