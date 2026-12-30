@@ -1644,6 +1644,22 @@
 "url":"https://shopee.co.th/product/984058892/18787950032",
 "was":19999
 },
+"p-rn17xts":{
+"cat":"phone",
+"checked":"2026-12-30",
+"days":3,
+"hi":12599,
+"img":"https://cf.shopee.co.th/file/th-11134207-81ztp-mx51b0aklfz260",
+"lo":8999,
+"pct":47,
+"price":8999,
+"rating":"4.9",
+"shop":"Xiaomi Thailand Store",
+"srcName":"1RAKADEE",
+"title":"Redmi Note 17 4G/5G (ราคาเริ่มต้น เลือกรุ่นได้)",
+"url":"https://shopee.co.th/product/426143063/55153277523",
+"was":16999
+},
 "p-s26u":{
 "cat":"phone",
 "checked":"2026-12-26",
@@ -1675,6 +1691,22 @@
 "url":"https://shopee.co.th/product/1578033434/44080141678",
 "was":69
 },
+"p-tabclip":{
+"cat":"phoneacc",
+"checked":"2026-12-30",
+"days":8,
+"hi":55,
+"img":"https://cf.shopee.co.th/file/th-11134207-7rasl-m767ad64br5b61",
+"lo":49,
+"pct":50,
+"price":49,
+"rating":"4.8",
+"shop":"Joyoing",
+"srcName":"1RAKADEE",
+"title":"ขาจับมือถือและแท็บเล็ต ปรับได้ 360 องศา",
+"url":"https://shopee.co.th/product/626692319/29179031329",
+"was":98
+},
 "p-timi":{
 "cat":"phone",
 "checked":"2026-12-26",
@@ -1704,6 +1736,22 @@
 "title":"Ugreen พาวเวอร์แบงก์ 20000mAh 145W",
 "url":"https://shopee.co.th/product/361518092/29554499659",
 "was":3180
+},
+"p-usb2a":{
+"cat":"phoneacc",
+"checked":"2026-12-30",
+"days":3,
+"hi":49,
+"img":"https://cf.shopee.co.th/file/th-11134207-81ztq-ms0rdtij3g9198",
+"lo":19,
+"pct":81,
+"price":19,
+"rating":"4.8",
+"shop":"believe shop88",
+"srcName":"1RAKADEE",
+"title":"สายชาร์จ USB 2A ยาว 1-2 เมตร",
+"url":"https://shopee.co.th/product/861061900/20775787437",
+"was":99
 },
 "p-xm17t":{
 "cat":"phone",
@@ -2478,6 +2526,6 @@
 "until":"2026-12-31T00:00"
 }
 },
-"updatedAt":"2026-12-30T08:17",
+"updatedAt":"2026-12-30T12:14",
 "v":1
 }
