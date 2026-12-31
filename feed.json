@@ -80,7 +80,7 @@
 "gsbcredit12":{
 "card":"gsb",
 "cat":"food",
-"checked":"2026-12-30",
+"checked":"2026-12-31",
 "code":"GSBCREDIT12",
 "end":"2026-12-31T23:59",
 "min":280,
@@ -417,7 +417,7 @@
 "cap":20,
 "card":"ktc-visa",
 "cat":"food",
-"checked":"2026-12-29",
+"checked":"2026-12-31",
 "code":"KTCFS20",
 "end":"2026-12-31T23:59",
 "min":200,
@@ -434,7 +434,7 @@
 "cap":20,
 "card":"ktc-visa",
 "cat":"food",
-"checked":"2026-12-29",
+"checked":"2026-12-31",
 "code":"KTCFS20",
 "end":"2027-01-31T23:59",
 "min":200,
@@ -450,7 +450,7 @@
 "ktcspf50-jan":{
 "card":"ktc-visa",
 "cat":"food",
-"checked":"2026-12-29",
+"checked":"2026-12-31",
 "code":"KTCSPF50",
 "end":"2027-01-24T23:59",
 "min":300,
@@ -466,7 +466,7 @@
 "ktcspfnew":{
 "card":"ktc-visa",
 "cat":"food",
-"checked":"2026-12-29",
+"checked":"2026-12-31",
 "code":"KTCSPFNEW",
 "end":"2027-01-31T23:59",
 "min":300,
@@ -580,7 +580,7 @@
 "xudec":{
 "card":"xu",
 "cat":"shop",
-"checked":"2026-12-30",
+"checked":"2026-12-31",
 "code":"XUDEC",
 "end":"2026-12-31T23:59",
 "min":1000,
@@ -1624,6 +1624,22 @@
 "url":"https://shopee.co.th/product/452488310/40433436997",
 "was":99999
 },
+"p-redmi17":{
+"cat":"phone",
+"checked":"2026-12-31",
+"days":3,
+"hi":9499,
+"img":"https://cf.shopee.co.th/file/th-11134207-81ztg-mx3dvz31rg8x5f",
+"lo":8399,
+"pct":48,
+"price":8399,
+"rating":"4.9",
+"shop":"Xiaomi Thailand Store",
+"srcName":"1RAKADEE",
+"title":"Xiaomi Redmi 17 5G จอ 6.9 นิ้ว แบต 7500mAh",
+"url":"https://shopee.co.th/product/426143063/50714027582",
+"was":15999
+},
 "p-reno":{
 "cat":"phone",
 "checked":"2026-12-26",
@@ -2606,6 +2622,6 @@
 "until":"2026-12-31T00:00"
 }
 },
-"updatedAt":"2026-12-31T08:14",
+"updatedAt":"2026-12-31T12:13",
 "v":1
 }
