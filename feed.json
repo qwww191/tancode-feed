@@ -96,7 +96,7 @@
 "gsbpayday":{
 "card":"gsb",
 "cat":"shop",
-"checked":"2026-12-30",
+"checked":"2026-12-31",
 "code":"GSBPAYDAY",
 "end":"2026-12-31T23:59",
 "min":1000,
@@ -236,6 +236,22 @@
 "trust":"official",
 "type":"baht",
 "value":350
+},
+"kscins12":{
+"card":"kfv",
+"cat":"shop",
+"checked":"2026-12-31",
+"code":"KSCINS12",
+"end":"2026-12-31T23:59",
+"min":10000,
+"note":"ต้องเลือกผ่อนเท่านั้น ทั้งเดือนมีแค่ 84 สิทธิ์ อาจเต็มแล้ว 1 ครั้งต่อคน บัตร XU ใช้ได้ด้วย ใช้ไม่ได้กับตั๋ว บัตรกำนัล นมผง ทอง เพชร",
+"src":"https://www.firstchoice.co.th/promotion/installment-shopee",
+"srcName":"กรุงศรีเฟิร์สช้อยส์",
+"start":"2026-12-01T00:00",
+"title":"กรุงศรีเฟิร์สช้อยส์ ผ่อน 0%",
+"trust":"official",
+"type":"baht",
+"value":1400
 },
 "ktc-apple12":{
 "card":"ktc",
@@ -1527,6 +1543,38 @@
 "url":"https://shopee.co.th/product/1032712715/42335553133",
 "was":299
 },
+"p-moovcs02":{
+"cat":"phoneacc",
+"checked":"2026-12-31",
+"days":3,
+"hi":120,
+"img":"https://cf.shopee.co.th/file/sg-11134201-8259y-mx2mibo07mz867",
+"lo":50,
+"pct":82,
+"price":50,
+"rating":"4.8",
+"shop":"Moov Thailand",
+"srcName":"1RAKADEE",
+"title":"Moov CS02 เคส Samsung S22-S26 / Z Flip / Z Fold (เลือกรุ่นได้)",
+"url":"https://shopee.co.th/product/30950658/22824229659",
+"was":279
+},
+"p-moovcs07":{
+"cat":"phoneacc",
+"checked":"2026-12-31",
+"days":3,
+"hi":140,
+"img":"https://cf.shopee.co.th/file/sg-11134201-825az-mx2mpcyi2o0w74",
+"lo":60,
+"pct":81,
+"price":60,
+"rating":"4.9",
+"shop":"Moov Thailand",
+"srcName":"1RAKADEE",
+"title":"Moov CS07 เคสแม่เหล็ก iPhone 15-18 (เลือกรุ่นได้)",
+"url":"https://shopee.co.th/product/30950658/41017558590",
+"was":319
+},
 "p-moovcs15":{
 "cat":"phoneacc",
 "checked":"2026-12-30",
@@ -2444,6 +2492,21 @@
 "url":"https://shopee.co.th/product/1207897148/25474716423",
 "was":398
 },
+"rk-usbledhub":{
+"cat":"gadget",
+"checked":"2026-12-31",
+"days":4,
+"hi":87,
+"img":"https://cf.shopee.co.th/file/sg-11134301-7ravc-ma1e8jtzcyfw20",
+"lo":36,
+"pct":63,
+"price":36,
+"rating":"4.9",
+"srcName":"1RAKADEE",
+"title":"ฮับ USB หลายพอร์ต มีสวิตช์เปิดปิดและไฟ LED",
+"url":"https://shopee.co.th/product/196268298/24045590941",
+"was":97
+},
 "rk-vitc":{
 "cat":"health",
 "checked":"2026-12-26",
@@ -2622,6 +2685,6 @@
 "until":"2026-12-31T00:00"
 }
 },
-"updatedAt":"2026-12-31T12:13",
+"updatedAt":"2026-12-31T18:14",
 "v":1
 }
