@@ -144,7 +144,7 @@
 "kfv-feb150":{
 "card":"kfv",
 "cat":"shop",
-"checked":"2026-12-30",
+"checked":"2026-12-31",
 "code":"KFVFEB150",
 "end":"2027-02-28T23:59",
 "min":1200,
@@ -160,7 +160,7 @@
 "kfv-feb350":{
 "card":"kfv",
 "cat":"shop",
-"checked":"2026-12-30",
+"checked":"2026-12-31",
 "code":"KFVFEB350",
 "end":"2027-02-28T23:59",
 "min":3000,
@@ -176,7 +176,7 @@
 "kfv-jan150":{
 "card":"kfv",
 "cat":"shop",
-"checked":"2026-12-30",
+"checked":"2026-12-31",
 "code":"KFVJAN150",
 "end":"2027-01-31T23:59",
 "min":1200,
@@ -192,7 +192,7 @@
 "kfv-jan350":{
 "card":"kfv",
 "cat":"shop",
-"checked":"2026-12-30",
+"checked":"2026-12-31",
 "code":"KFVJAN350",
 "end":"2027-01-31T23:59",
 "min":3000,
@@ -208,7 +208,7 @@
 "kfv-mar150":{
 "card":"kfv",
 "cat":"shop",
-"checked":"2026-12-30",
+"checked":"2026-12-31",
 "code":"KFVMAR150",
 "end":"2027-03-31T23:59",
 "min":1200,
@@ -224,7 +224,7 @@
 "kfv-mar350":{
 "card":"kfv",
 "cat":"shop",
-"checked":"2026-12-30",
+"checked":"2026-12-31",
 "code":"KFVMAR350",
 "end":"2027-03-31T23:59",
 "min":3000,
@@ -240,7 +240,7 @@
 "ktc-apple12":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-30",
+"checked":"2026-12-31",
 "code":"KTCAP12",
 "end":"2026-12-31T23:59",
 "min":40000,
@@ -256,7 +256,7 @@
 "ktc-inst":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-30",
+"checked":"2026-12-31",
 "end":"2026-12-31T23:59",
 "link":"https://shopee.co.th/m/partnership-vouchers-rewards",
 "min":11500,
@@ -272,7 +272,7 @@
 "ktc-mall":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-30",
+"checked":"2026-12-31",
 "end":"2026-12-31T23:59",
 "link":"https://shopee.co.th/m/psh-partnership#shopeemallvc",
 "min":2000,
@@ -288,7 +288,7 @@
 "ktc-mall-visa":{
 "card":"ktc-visa",
 "cat":"shop",
-"checked":"2026-12-30",
+"checked":"2026-12-31",
 "end":"2026-12-31T23:59",
 "link":"https://shopee.co.th/m/psh-partnership#shopeemallvc",
 "min":3300,
@@ -320,7 +320,7 @@
 "ktc-mc80":{
 "card":"ktc-mc",
 "cat":"shop",
-"checked":"2026-12-30",
+"checked":"2026-12-31",
 "end":"2026-12-31T23:59",
 "how":"ไม่ต้องใช้โค้ด จ่ายด้วยบัตร KTC Mastercard",
 "min":800,
@@ -336,7 +336,7 @@
 "ktc-payday":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-30",
+"checked":"2026-12-31",
 "code":"KTCPAYDAY",
 "end":"2026-12-31T23:59",
 "min":2000,
@@ -352,7 +352,7 @@
 "ktc-prem12":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-30",
+"checked":"2026-12-31",
 "code":"KTCPREM12",
 "end":"2026-12-31T23:59",
 "min":2500,
@@ -365,29 +365,10 @@
 "type":"baht",
 "value":650
 },
-"ktc-wed":{
-"card":"ktc",
-"cat":"shop",
-"checked":"2026-12-30",
-"code":"KTCWED",
-"dow":[
-3
-],
-"end":"2026-12-30T23:59",
-"min":1600,
-"note":"1 ครั้งต่อคนต่อวันพุธ พุธที่ 30 ธ.ค. เป็นรอบสุดท้ายของรายการนี้",
-"src":"https://www.ktc.co.th/promotion/online-shopping-services/online-shopping/shopee-codes",
-"srcName":"KTC",
-"start":"2026-02-04T00:00",
-"title":"KTC ทุกวันพุธ",
-"trust":"official",
-"type":"baht",
-"value":180
-},
 "ktc12":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-30",
+"checked":"2026-12-31",
 "code":"KTC12",
 "end":"2026-12-31T23:59",
 "min":1400,
@@ -403,7 +384,7 @@
 "ktc12h":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-30",
+"checked":"2026-12-31",
 "code":"KTC12H",
 "end":"2026-12-31T23:59",
 "min":25000,
@@ -419,7 +400,7 @@
 "ktc12hh":{
 "card":"ktc",
 "cat":"shop",
-"checked":"2026-12-30",
+"checked":"2026-12-31",
 "code":"KTC12HH",
 "end":"2026-12-31T23:59",
 "min":40000,
@@ -501,7 +482,7 @@
 "ktcupi01":{
 "card":"ktc-upi",
 "cat":"shop",
-"checked":"2026-12-30",
+"checked":"2026-12-31",
 "code":"KTCUPI01",
 "end":"2027-01-31T23:59",
 "min":1200,
@@ -517,7 +498,7 @@
 "ktcupi01h":{
 "card":"ktc-upi",
 "cat":"shop",
-"checked":"2026-12-30",
+"checked":"2026-12-31",
 "code":"KTCUPI01H",
 "end":"2027-01-31T23:59",
 "min":8000,
@@ -533,7 +514,7 @@
 "ktcupi12":{
 "card":"ktc-upi",
 "cat":"shop",
-"checked":"2026-12-30",
+"checked":"2026-12-31",
 "code":"KTCUPI12",
 "end":"2026-12-31T23:59",
 "min":1200,
@@ -549,7 +530,7 @@
 "ktcupi12h":{
 "card":"ktc-upi",
 "cat":"shop",
-"checked":"2026-12-30",
+"checked":"2026-12-31",
 "code":"KTCUPI12H",
 "end":"2026-12-31T23:59",
 "min":8000,
@@ -1741,8 +1722,8 @@
 },
 "p-timi":{
 "cat":"phone",
-"checked":"2026-12-26",
-"days":4,
+"checked":"2026-12-31",
+"days":6,
 "hi":2010,
 "lo":2010,
 "pct":75,
@@ -1808,9 +1789,12 @@
 },
 "p-xm18":{
 "cat":"phone",
-"checked":"2026-12-26",
+"checked":"2026-12-31",
+"days":3,
+"hi":44999,
+"lo":44900,
 "pct":59,
-"price":44900,
+"price":44999,
 "promo":{
 "base":52999,
 "model":"รุ่น 18 Pro Max",
@@ -2488,7 +2472,7 @@
 "x-17ultra-jm":{
 "asof":"ต้นทางไม่ระบุวันที่",
 "cat":"phone",
-"checked":"2026-12-30",
+"checked":"2026-12-31",
 "hi":44990,
 "pic":"48855479732",
 "price":39990,
@@ -2579,17 +2563,6 @@
 "status":"sure",
 "title":"ใช้โค้ดเดือน ธ.ค. ให้หมดก่อนเที่ยงคืน"
 },
-"ktcwed-1230":{
-"at":"2026-12-30T00:00",
-"cards":[
-"ktc"
-],
-"kind":"drop",
-"note":"พุธสุดท้ายของรายการนี้",
-"src":"https://www.ktc.co.th/promotion/online-shopping-services/online-shopping/shopee-codes",
-"status":"sure",
-"title":"KTCWED ลด 180 รอบสุดท้าย"
-},
 "mid-0115":{
 "at":"2027-01-15T00:00",
 "kind":"drop",
@@ -2633,6 +2606,6 @@
 "until":"2026-12-31T00:00"
 }
 },
-"updatedAt":"2026-12-30T20:16",
+"updatedAt":"2026-12-31T08:14",
 "v":1
 }
