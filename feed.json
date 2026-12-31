@@ -1342,8 +1342,8 @@
 },
 "p-dissing":{
 "cat":"phoneacc",
-"checked":"2026-12-26",
-"days":7,
+"checked":"2026-12-30",
+"days":9,
 "hi":950,
 "img":"https://cf.shopee.co.th/file/th-11134207-81ztg-mrjol2qjqps27e",
 "lo":850,
@@ -1390,8 +1390,8 @@
 },
 "p-eloop":{
 "cat":"phoneacc",
-"checked":"2026-12-26",
-"days":2,
+"checked":"2026-12-27",
+"days":3,
 "hi":329,
 "lo":304,
 "pct":57,
@@ -1575,6 +1575,22 @@
 "url":"https://shopee.co.th/product/30950658/41017558590",
 "was":319
 },
+"p-moovcs07b":{
+"cat":"phoneacc",
+"checked":"2026-12-31",
+"days":7,
+"hi":120,
+"img":"https://cf.shopee.co.th/file/sg-11134201-825b9-mx2mhb33vaxpa5",
+"lo":80,
+"pct":73,
+"price":80,
+"rating":"4.9",
+"shop":"Moov Thailand",
+"srcName":"1RAKADEE",
+"title":"Moov CS07 เคสแม่เหล็ก iPhone 11-17 (เลือกรุ่นได้)",
+"url":"https://shopee.co.th/product/30950658/26412563687",
+"was":299
+},
 "p-moovcs15":{
 "cat":"phoneacc",
 "checked":"2026-12-30",
@@ -1605,6 +1621,22 @@
 "title":"realme Note 80 4/64GB",
 "url":"https://shopee.co.th/product/180188941/57805610451",
 "was":8499
+},
+"p-oppofilm":{
+"cat":"phoneacc",
+"checked":"2026-12-31",
+"days":4,
+"hi":37,
+"img":"https://cf.shopee.co.th/file/th-11134207-81ztn-miu0512i8jr81a",
+"lo":12,
+"pct":60,
+"price":12,
+"rating":"4.8",
+"shop":"Kiddy_999_shop",
+"srcName":"1RAKADEE",
+"title":"ฟิล์มกระจกกันมอง OPPO เต็มจอ (เลือกรุ่นได้)",
+"url":"https://shopee.co.th/product/266858842/56103433820",
+"was":30
 },
 "p-orsens10":{
 "cat":"phoneacc",
@@ -1690,15 +1722,18 @@
 },
 "p-reno":{
 "cat":"phone",
-"checked":"2026-12-26",
-"pct":17,
-"price":18999,
+"checked":"2026-12-31",
+"days":3,
+"hi":18999,
+"lo":17999,
+"pct":16,
+"price":17999,
 "rating":"5.0",
 "shop":"OPPO Official Store",
 "srcName":"1RAKADEE",
 "title":"OPPO Reno16 F 5G",
 "url":"https://shopee.co.th/product/53892420/42481652707",
-"was":22999
+"was":21499
 },
 "p-rn17":{
 "cat":"phone",
@@ -2537,9 +2572,9 @@
 "url":"https://shopee.co.th/product/389528981/48855479732"
 },
 "x-17ultra-adv":{
-"asof":"เช็ก 30 ธ.ค.",
+"asof":"เช็ก 31 ธ.ค.",
 "cat":"phone",
-"checked":"2026-12-30",
+"checked":"2026-12-31",
 "hi":44990,
 "pic":"48855479732",
 "price":39999,
@@ -2685,6 +2720,6 @@
 "until":"2026-12-31T00:00"
 }
 },
-"updatedAt":"2026-12-31T18:14",
+"updatedAt":"2026-12-31T20:17",
 "v":1
 }
