@@ -306,6 +306,54 @@
 "trust":"official",
 "type":"baht",
 "value":1000
+},
+"xufeb":{
+"card":"xu",
+"cat":"shop",
+"checked":"2027-01-01",
+"code":"XUFEB",
+"end":"2027-02-28T23:59",
+"min":3000,
+"note":"ทั้งเดือนมีแค่ 39 สิทธิ์ ปล่อยวันที่ 1 เวลา 00:00 น. 1 ครั้งต่อคน ใช้ไม่ได้กับตั๋ว บัตรกำนัล นมผงสูตร 1-2 ทอง เพชร",
+"src":"https://www.firstchoice.co.th/promotion/xu-shopee",
+"srcName":"กรุงศรีเฟิร์สช้อยส์",
+"start":"2027-02-01T00:00",
+"title":"XU บัตรเครดิตดิจิทัล เดือน ก.พ.",
+"trust":"official",
+"type":"baht",
+"value":400
+},
+"xujan":{
+"card":"xu",
+"cat":"shop",
+"checked":"2027-01-01",
+"code":"XUJAN",
+"end":"2027-01-31T23:59",
+"min":3000,
+"note":"ทั้งเดือนมีแค่ 40 สิทธิ์ ปล่อยวันที่ 1 เวลา 00:00 น. อาจเต็มแล้ว 1 ครั้งต่อคน ใช้ไม่ได้กับตั๋ว บัตรกำนัล นมผงสูตร 1-2 ทอง เพชร",
+"src":"https://www.firstchoice.co.th/promotion/xu-shopee",
+"srcName":"กรุงศรีเฟิร์สช้อยส์",
+"start":"2027-01-01T00:00",
+"title":"XU บัตรเครดิตดิจิทัล เดือน ม.ค.",
+"trust":"official",
+"type":"baht",
+"value":400
+},
+"xumar":{
+"card":"xu",
+"cat":"shop",
+"checked":"2027-01-01",
+"code":"XUMAR",
+"end":"2027-03-31T23:59",
+"min":3000,
+"note":"ทั้งเดือนมีแค่ 39 สิทธิ์ ปล่อยวันที่ 1 เวลา 00:00 น. 1 ครั้งต่อคน ใช้ไม่ได้กับตั๋ว บัตรกำนัล นมผงสูตร 1-2 ทอง เพชร",
+"src":"https://www.firstchoice.co.th/promotion/xu-shopee",
+"srcName":"กรุงศรีเฟิร์สช้อยส์",
+"start":"2027-03-01T00:00",
+"title":"XU บัตรเครดิตดิจิทัล เดือน มี.ค.",
+"trust":"official",
+"type":"baht",
+"value":400
 }
 },
 "deals":{
@@ -1721,6 +1769,21 @@
 "url":"https://shopee.co.th/product/1095739424/25919345425",
 "was":1999
 },
+"rk-chiq138":{
+"cat":"appliance",
+"checked":"2026-12-31",
+"days":7,
+"hi":9999,
+"img":"https://cf.shopee.co.th/file/th-11134207-81ztp-mw6i9gwqmdjf9e",
+"lo":5299,
+"pct":47,
+"price":5299,
+"rating":"4.9",
+"srcName":"1RAKADEE",
+"title":"CHiQ ตู้เย็น 2 ประตู 138 ลิตร CTM138LS-1",
+"url":"https://shopee.co.th/product/592951791/19187472391",
+"was":9999
+},
 "rk-concealer":{
 "cat":"beauty",
 "checked":"2026-12-26",
@@ -1866,6 +1929,21 @@
 "url":"https://shopee.co.th/product/1224076627/43403700745",
 "was":5999
 },
+"rk-haiery101":{
+"cat":"appliance",
+"checked":"2026-12-31",
+"days":9,
+"hi":1290,
+"img":"https://cf.shopee.co.th/file/th-11134207-81zti-mpdbvj4kdzbg40",
+"lo":992,
+"pct":67,
+"price":992,
+"rating":"4.9",
+"srcName":"1RAKADEE",
+"title":"Haier เครื่องดูดไรฝุ่น UV ลมร้อน HSM-Y101",
+"url":"https://shopee.co.th/product/1224076627/28185873030",
+"was":2999
+},
 "rk-handball":{
 "cat":"health",
 "checked":"2026-12-26",
@@ -1996,6 +2074,21 @@
 "title":"ไฟหิ่งห้อยโซลาร์ LED 300 ดวง 32 เมตร",
 "url":"https://shopee.co.th/product/1484062291/41860279790",
 "was":379
+},
+"rk-magrubik":{
+"cat":"toy",
+"checked":"2026-12-31",
+"days":5,
+"hi":289,
+"img":"https://cf.shopee.co.th/file/th-11134207-81ztm-muvv5hubvock12",
+"lo":99,
+"pct":44,
+"price":99,
+"rating":"4.8",
+"srcName":"1RAKADEE",
+"title":"รูบิค 3x3 แม่เหล็ก แบบเคลือบสี",
+"url":"https://shopee.co.th/product/1659867915/44820134454",
+"was":178
 },
 "rk-mealworm":{
 "cat":"pet",
@@ -2354,7 +2447,8 @@
 "cards":[
 "kfv",
 "ktc",
-"ktc-upi"
+"ktc-upi",
+"xu"
 ],
 "kind":"drop",
 "note":"ปล่อยเที่ยงคืนวันปีใหม่ จำนวนจำกัด",
@@ -2366,7 +2460,8 @@
 "at":"2027-02-01T00:00",
 "cards":[
 "kfv",
-"ktc"
+"ktc",
+"xu"
 ],
 "kind":"drop",
 "note":"ปล่อยเที่ยงคืน จำนวนจำกัด",
@@ -2377,7 +2472,8 @@
 "bank-0301":{
 "at":"2027-03-01T00:00",
 "cards":[
-"kfv"
+"kfv",
+"xu"
 ],
 "kind":"drop",
 "note":"ปล่อยเที่ยงคืน จำนวนจำกัด",
@@ -2440,6 +2536,6 @@
 "title":"Shopee 2.2"
 }
 },
-"updatedAt":"2027-01-01T08:27",
+"updatedAt":"2027-01-01T12:13",
 "v":1
 }
