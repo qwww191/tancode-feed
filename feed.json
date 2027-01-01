@@ -1958,6 +1958,21 @@
 "url":"https://shopee.co.th/product/57766351/3731720996",
 "was":139
 },
+"rk-hexkey9":{
+"cat":"tools",
+"checked":"2026-12-31",
+"days":5,
+"hi":50,
+"img":"https://cf.shopee.co.th/file/sg-11134201-7rdwx-lz8fxwfubmwad1",
+"lo":16,
+"pct":76,
+"price":16,
+"rating":"4.9",
+"srcName":"1RAKADEE",
+"title":"ประแจหกเหลี่ยม CR-V ชุด 9 ชิ้น (เลือกหัวบอล หัวตรง หัวดาวได้)",
+"url":"https://shopee.co.th/product/1317878418/29206537051",
+"was":67
+},
 "rk-ibedpillow":{
 "cat":"home",
 "checked":"2026-12-30",
@@ -2536,6 +2551,6 @@
 "title":"Shopee 2.2"
 }
 },
-"updatedAt":"2027-01-01T12:13",
+"updatedAt":"2027-01-01T18:13",
 "v":1
 }
